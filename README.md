@@ -2,9 +2,9 @@
 
 ### Full-Stack Developer | React · Next.js · TypeScript · Node.js
 
-I'm a BCA student and product-focused Full-Stack Developer from India. I enjoy building practical software, working through complex engineering problems, and turning ideas into reliable applications.
+I'm a BCA student and product-focused Full-Stack Developer from India. I build practical web applications and enjoy solving engineering problems across frontend, backend, databases, authentication, and integrations.
 
-My work spans frontend development, backend architecture, database design, authentication, third-party integrations, and AI-powered products.
+**🌐 Portfolio:** [akhtarraza.in](https://www.akhtarraza.in/) · **LinkedIn:** [Connect with me](https://www.linkedin.com/in/akhtarraza-dev/) · **Email:** Available through my portfolio
 
 **Currently open to:** Full-Stack Developer Internships, Junior Developer Roles, and Freelance Projects.
 
